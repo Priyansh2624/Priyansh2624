@@ -1,5 +1,5 @@
 ![Saturn_in_deep_space-NASA](saturn-banner.png)
-## Hi, I’m Priyansh Sarkar 👋
+## Hi, I’m Priyansh Sarkar
 
 I’m curious about science in general, especially physics, astronomy, and astrophysics. I’m also interested in VLSI and digital design, and I enjoy building hardware projects in Verilog.
 
